@@ -1,0 +1,3 @@
+// TODO: Manasi to review and approve before launch. Draft text is in SPEC.md §6.2.
+export const about =
+  "Ownership-driven operations professional with 3+ years in EdTech, now specialising in business analysis through the NextLeap BA Fellowship. At PhysicsWallah she led learning operations for 500K+ students across 5 verticals, designed resolution frameworks that cut response times from weeks to 12–24 hours, and built performance-tracking systems now used org-wide. She works at the intersection of data, process design, and stakeholder management — and brings a builder's mindset to every programme.";
