@@ -7,6 +7,17 @@
   --accent: #0f5c5a;
   --accent-light: #e8f4f3;
   --line: #e4e6e3;
+  --accent-fg: #ffffff;
+}
+
+[data-theme="dark"] {
+  --bg: #131618;
+  --ink: #e8eaeb;
+  --muted: #8a9199;
+  --accent: #1a9e9b;
+  --accent-light: #0d3433;
+  --line: #2a2f33;
+  --accent-fg: #0a1f1f;
 }
 
 @theme inline {
@@ -22,6 +33,7 @@
 
 html {
   scroll-behavior: smooth;
+  color-scheme: light dark;
 }
 
 body {
@@ -31,6 +43,7 @@ body {
   font-size: 1rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  transition: background-color 200ms ease, color 200ms ease;
 }
 
 /* Scroll reveal */

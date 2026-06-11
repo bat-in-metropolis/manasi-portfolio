@@ -17,7 +17,7 @@ export function PhotoWithFallback({ src, alt }: Props) {
         className="absolute inset-0 flex items-center justify-center text-5xl font-semibold select-none"
         style={{
           backgroundColor: "var(--accent)",
-          color: "#fff",
+          color: "var(--accent-fg)",
           fontFamily: "var(--font-fraunces)",
         }}
         aria-label={alt}

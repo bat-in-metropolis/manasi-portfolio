@@ -5,5 +5,5 @@ export const identity = {
   email: "manasideo15@gmail.com",
   linkedin: "https://in.linkedin.com/in/manasideo15",
   location: "Jharkhand, India",
-  photo: "/manasi.jpg",
+  photo: "/image/manasi.png",
 } as const;

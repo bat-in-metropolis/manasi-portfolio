@@ -55,7 +55,7 @@ export function Hero() {
               className="inline-flex items-center px-5 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 hover:-translate-y-px"
               style={{
                 backgroundColor: "var(--accent)",
-                color: "#fff",
+                color: "var(--accent-fg)",
               }}
             >
               View case studies

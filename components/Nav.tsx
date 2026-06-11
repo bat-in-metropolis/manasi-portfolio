@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { identity } from "@/content/identity";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const links = [
   { label: "About", href: "#about" },
@@ -64,6 +65,8 @@ export function Nav() {
               </li>
             ))}
           </ul>
+
+          <ThemeToggle />
 
           {/* Hamburger */}
           <button
