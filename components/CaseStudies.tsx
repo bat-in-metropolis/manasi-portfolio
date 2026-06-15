@@ -35,7 +35,7 @@ function ComingSoonCard({ index }: { index: number }) {
             strokeLinecap="round"
           />
         </svg>
-        <span className="text-xs font-medium uppercase tracking-wider" style={{ color: "var(--muted)" }}>
+        <span className="text-xs font-medium" style={{ color: "var(--muted)" }}>
           Coming soon
         </span>
       </div>
@@ -74,7 +74,7 @@ export function CaseStudies() {
           className="text-2xl md:text-3xl font-semibold"
           style={{ fontFamily: "var(--font-fraunces)", color: "var(--ink)" }}
         >
-          Case Studies
+          Case studies
         </h2>
       </div>
       <p className="text-sm mb-10" style={{ color: "var(--muted)" }}>

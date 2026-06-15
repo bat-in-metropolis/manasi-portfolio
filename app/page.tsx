@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <>
       <Nav />
-      <main>
+      <main id="main">
         <Hero />
         <div
           className="max-w-5xl mx-auto px-6"

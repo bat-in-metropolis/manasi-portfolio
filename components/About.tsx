@@ -24,8 +24,8 @@ export function About() {
         </h2>
       </div>
       <p
-        className="text-base md:text-lg leading-relaxed max-w-2xl"
-        style={{ color: "var(--muted)" }}
+        className="text-lg md:text-xl leading-relaxed max-w-2xl"
+        style={{ color: "var(--ink)" }}
       >
         {about}
       </p>

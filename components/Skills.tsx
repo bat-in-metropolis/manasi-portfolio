@@ -7,8 +7,8 @@ function ChipGroup({ title, items }: { title: string; items: string[] }) {
   return (
     <div>
       <h3
-        className="text-xs font-semibold uppercase tracking-wider mb-3"
-        style={{ color: "var(--muted)" }}
+        className="text-sm font-normal italic mb-4"
+        style={{ fontFamily: "var(--font-fraunces)", color: "var(--muted)" }}
       >
         {title}
       </h3>
@@ -16,7 +16,7 @@ function ChipGroup({ title, items }: { title: string; items: string[] }) {
         {items.map((item) => (
           <span
             key={item}
-            className="text-sm px-3 py-1.5 rounded-full border"
+            className="text-sm px-3 py-1.5 rounded border"
             style={{
               borderColor: "var(--line)",
               color: "var(--ink)",
@@ -48,7 +48,7 @@ export function Skills() {
           className="text-2xl md:text-3xl font-semibold"
           style={{ fontFamily: "var(--font-fraunces)", color: "var(--ink)" }}
         >
-          Skills & Tools
+          Skills & tools
         </h2>
       </div>
 

@@ -7,14 +7,15 @@ import { identity } from "@/content/identity";
 const fraunces = Fraunces({
   variable: "--font-fraunces",
   subsets: ["latin"],
-  weight: ["600"],
+  weight: ["300", "400", "500", "600", "700", "900"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
 const publicSans = Public_Sans({
   variable: "--font-public-sans",
   subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: ["300", "400", "500", "600"],
   display: "swap",
 });
 
@@ -74,6 +75,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen flex flex-col antialiased">
+        <a href="#main" className="skip-link">Skip to content</a>
         {children}
         <Analytics />
       </body>

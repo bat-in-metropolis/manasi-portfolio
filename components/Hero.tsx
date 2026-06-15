@@ -30,21 +30,19 @@ export function Hero() {
       <div className="flex flex-col-reverse md:flex-row md:items-start md:gap-16 gap-10">
         {/* Text column */}
         <div className="flex-1 min-w-0">
-          <p
-            className="text-sm font-medium tracking-widest uppercase mb-3"
-            style={{ color: "var(--accent)" }}
-          >
-            Portfolio
-          </p>
           <h1
-            className="text-4xl sm:text-5xl md:text-6xl font-semibold leading-tight mb-4"
-            style={{ fontFamily: "var(--font-fraunces)", color: "var(--ink)" }}
+            className="text-4xl sm:text-5xl md:text-6xl font-black leading-tight mb-4"
+            style={{
+              fontFamily: "var(--font-fraunces)",
+              color: "var(--ink)",
+              letterSpacing: "-0.02em",
+            }}
           >
             {identity.name}
           </h1>
           <p
             className="text-lg md:text-xl leading-snug mb-8 max-w-xl"
-            style={{ color: "var(--muted)" }}
+            style={{ color: "var(--ink)", fontWeight: 400, opacity: 0.7 }}
           >
             {identity.tagline}
           </p>
@@ -52,7 +50,7 @@ export function Hero() {
           <div className="flex flex-wrap gap-3 mb-12">
             <a
               href="#case-studies"
-              className="inline-flex items-center px-5 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 hover:-translate-y-px"
+              className="inline-flex items-center px-5 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 hover:-translate-y-px active:scale-[0.98] active:translate-y-0"
               style={{
                 backgroundColor: "var(--accent)",
                 color: "var(--accent-fg)",
@@ -62,7 +60,7 @@ export function Hero() {
             </a>
             <a
               href="#contact"
-              className="inline-flex items-center px-5 py-2.5 rounded-lg text-sm font-medium border transition-all duration-150 hover:-translate-y-px"
+              className="inline-flex items-center px-5 py-2.5 rounded-lg text-sm font-medium border transition-all duration-150 hover:-translate-y-px active:scale-[0.98] active:translate-y-0"
               style={{
                 borderColor: "var(--line)",
                 color: "var(--ink)",
@@ -73,32 +71,24 @@ export function Hero() {
             </a>
           </div>
 
-          {/* Metric ledger */}
+          {/* Metrics */}
           <div
-            className="flex items-stretch divide-x rounded-xl overflow-hidden border"
-            style={{
-              borderColor: "var(--line)",
-            }}
+            className="flex gap-10 pt-8"
+            style={{ borderTop: "1px solid var(--line)" }}
           >
             {metrics.map((m) => (
-              <div
-                key={m.label}
-                className="flex-1 px-5 py-4 text-center"
-                style={{ borderColor: "var(--line)" }}
-              >
+              <div key={m.label}>
                 <div
-                  className="tabular-nums text-2xl sm:text-3xl font-semibold leading-none mb-1"
+                  className="tabular-nums text-3xl sm:text-4xl font-black leading-none mb-1.5"
                   style={{
                     fontFamily: "var(--font-fraunces)",
-                    color: "var(--accent)",
+                    color: "var(--ink)",
+                    letterSpacing: "-0.02em",
                   }}
                 >
                   {m.value}
                 </div>
-                <div
-                  className="text-xs uppercase tracking-wider"
-                  style={{ color: "var(--muted)" }}
-                >
+                <div className="text-xs" style={{ color: "var(--muted)" }}>
                   {m.label}
                 </div>
               </div>

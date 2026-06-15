@@ -32,7 +32,7 @@ export function Contact() {
       <div className="flex flex-col sm:flex-row gap-4">
         <a
           href={`mailto:${identity.email}`}
-          className="inline-flex items-center gap-3 px-5 py-3 rounded-xl border text-sm font-medium transition-all duration-150 hover:-translate-y-px hover:border-[var(--accent)]"
+          className="inline-flex items-center gap-3 px-5 py-3 rounded-xl border text-sm font-medium transition-all duration-150 hover:-translate-y-px hover:border-[var(--accent)] active:scale-[0.98] active:translate-y-0"
           style={{ borderColor: "var(--line)", color: "var(--ink)" }}
         >
           <svg
@@ -66,7 +66,7 @@ export function Contact() {
           href={identity.linkedin}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-3 px-5 py-3 rounded-xl border text-sm font-medium transition-all duration-150 hover:-translate-y-px hover:border-[var(--accent)]"
+          className="inline-flex items-center gap-3 px-5 py-3 rounded-xl border text-sm font-medium transition-all duration-150 hover:-translate-y-px hover:border-[var(--accent)] active:scale-[0.98] active:translate-y-0"
           style={{ borderColor: "var(--line)", color: "var(--ink)" }}
         >
           <svg

@@ -5,7 +5,7 @@ export function CaseStudyCard({ study }: { study: CaseStudy }) {
   return (
     <Link
       href={`/case-studies/${study.slug}`}
-      className="group block rounded-2xl border p-6 transition-all duration-150 cursor-pointer hover:-translate-y-0.5 hover:shadow-md"
+      className="group block rounded-2xl border p-6 cursor-pointer transition-transform duration-150 hover:-translate-y-0.5 card-hover-shadow"
       style={{ borderColor: "var(--line)", backgroundColor: "var(--bg)" }}
     >
       <h3
